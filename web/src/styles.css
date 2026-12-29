@@ -1,0 +1,21 @@
+:root { font-family: system-ui, sans-serif; color: #1f2933; background: #f4f6f8; }
+main { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-bottom: 0.25rem; }
+.stats { color: #52606d; margin-top: 0; }
+.error { background: #fde8e8; color: #9b1c1c; padding: 0.75rem; border-radius: 6px; }
+
+form { display: grid; grid-template-columns: 2fr 2fr 1fr; gap: 0.75rem; background: white; padding: 1rem; border-radius: 8px; }
+label { display: grid; gap: 0.25rem; font-size: 0.875rem; color: #52606d; }
+.wide { grid-column: 1 / -1; }
+input, select, textarea { font: inherit; color: #1f2933; padding: 0.5rem; border: 1px solid #cbd2d9; border-radius: 6px; }
+button { font: inherit; padding: 0.5rem 1rem; border: 0; border-radius: 6px; background: #1d4ed8; color: white; cursor: pointer; }
+button:hover { background: #1e40af; }
+form button { justify-self: start; }
+
+.filter { display: inline-grid; margin: 1.25rem 0 0.75rem; }
+.tickets { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.tickets li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: white; padding: 0.75rem 1rem; border-radius: 8px; }
+.tickets p { margin: 0.25rem 0; }
+.tickets small { color: #52606d; }
+
+@media (max-width: 600px) { form { grid-template-columns: 1fr; } }
